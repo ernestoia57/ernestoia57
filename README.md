@@ -9,6 +9,9 @@ I study how computer vision models behave when input conditions change. I have a
 
 I’m available for remote work in **object detection evaluation, Python automation and sensor data analysis**. For example, I can compare a detector’s predictions against labeled images, identify missed objects and duplicate counts, and deliver a Python script and a short report your team can reproduce.
 
+[Sample audit · When a correct count hides a missed part](https://github.com/ernestoia57/ernestoia57/blob/main/counting-audit.md)  
+A synthetic example showing how the confidence threshold affects missed parts, duplicate detections and total counts.
+
 [Get in touch on LinkedIn](https://www.linkedin.com/in/eisidro/) with the problem you’re trying to solve, the data format and the result you need.
 
 ## Research and teaching
